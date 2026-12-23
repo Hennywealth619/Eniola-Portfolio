@@ -187,7 +187,7 @@ function App() {
                 </p>
                 <span className="project-status">Published · Live</span>
                 <a
-                  href="https://hennywealth619-hello-hub.wealthresearchhub619.workers.dev/"
+                  href="https://hennywealth619-hello-hub.adebowaleeniola.workers.dev/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
