@@ -288,74 +288,88 @@ function App() {
 </section>
 ```
 
-        {/* EXPERIENCE SECTION */}
-        <section id="experience" className="experience-section">
-          <h2>My Experience & Education</h2>
+        ```jsx
+{/* EXPERIENCE SECTION */}
+<section id="experience" className="experience-section">
+  <h2>My Experience & Education</h2>
 
-          <div className="experience-list">
-            <div className="experience-item">
-              <span className="experience-date">CURRENT</span>
-              <h3>NYSC Corps Member</h3>
-              <h4>Imeko-Afon, Ogun State</h4>
-              <p>
-                Currently serving as a National Youth Service Corps
-                member in Imeko-Afon, Ogun State, contributing to
-                community development and gaining valuable
-                professional experience.
-              </p>
-            </div>
+  <div className="experience-list">
 
-            <div className="experience-item">
-              <span className="experience-date">
-                MAR 2024 – PRESENT
-              </span>
-              <h3>Administrative Experience</h3>
-              <h4>HOC</h4>
-              <p>
-                Supporting administrative operations, coordinating
-                activities and contributing to the management of
-                an organisation with approximately 80 workers.
-              </p>
-            </div>
+    {/* NYSC */}
+    <div className="experience-item">
+      <span className="experience-date">CURRENT</span>
+      <h3>NYSC Corps Member</h3>
+      <h4>Imeko-Afon, Ogun State</h4>
+      <p>
+        Currently serving as a National Youth Service Corps
+        member in Ogun State, gaining professional experience,
+        contributing to community development and strengthening
+        my leadership, communication and interpersonal skills.
+      </p>
+    </div>
 
-            <div className="experience-item">
-              <span className="experience-date">
-                JUL 2023 – JAN 2024
-              </span>
-              <h3>Industrial Training</h3>
-              <h4>Pomology Farms</h4>
-              <p>
-                Gained practical agricultural experience through
-                industrial training, strengthening my understanding
-                of agricultural practices and farm operations.
-              </p>
-            </div>
+    {/* HOC */}
+    <div className="experience-item">
+      <span className="experience-date">
+        MAR 2024 – PRESENT
+      </span>
+      <h3>Administrative Experience</h3>
+      <h4>HOC</h4>
+      <p>
+        Supporting organisational administration, coordinating
+        activities and contributing to daily operational
+        management within an organisation of approximately
+        80 workers. Developing experience in leadership,
+        organisation and administrative coordination.
+      </p>
+    </div>
 
-            <div className="experience-item">
-              <span className="experience-date">2021 – 2024</span>
-              <h3>Sports Director</h3>
-              <h4>NACEPS</h4>
-              <p>
-                Provided leadership and supported sports activities,
-                coordination and participation involving over
-                410 participants.
-              </p>
-            </div>
+    {/* INDUSTRIAL TRAINING */}
+    <div className="experience-item">
+      <span className="experience-date">
+        JUL 2023 – JAN 2024
+      </span>
+      <h3>Industrial Training</h3>
+      <h4>Pomology Farms</h4>
+      <p>
+        Acquired practical agricultural experience through
+        industrial training, gaining exposure to farm operations,
+        agricultural practices and the practical application
+        of knowledge in crop production.
+      </p>
+    </div>
 
-            <div className="experience-item">
-              <span className="experience-date">2019 – 2024</span>
-              <h3>B.Sc. Crop and Environmental Protection</h3>
-              <h4>
-                Ladoke Akintola University of Technology (LAUTECH)
-              </h4>
-              <p>
-                Completed an undergraduate degree, developing
-                a strong academic foundation in crop science,
-                environmental protection and agriculture.
-              </p>
-            </div>
-          </div>
-        </section>
+    {/* NACEPS */}
+    <div className="experience-item">
+      <span className="experience-date">2021 – 2024</span>
+      <h3>Sports Director</h3>
+      <h4>NACEPS</h4>
+      <p>
+        Provided leadership in sports administration, coordinated
+        sporting activities and supported participation and
+        engagement within the organisation. Developed valuable
+        skills in teamwork, event coordination and leadership.
+      </p>
+    </div>
+
+    {/* EDUCATION */}
+    <div className="experience-item">
+      <span className="experience-date">2019 – 2024</span>
+      <h3>B.Sc. Crop and Environmental Protection</h3>
+      <h4>
+        Ladoke Akintola University of Technology (LAUTECH)
+      </h4>
+      <p>
+        Completed a Bachelor of Science degree, building an
+        academic foundation in crop science, environmental
+        protection, agricultural systems and sustainable
+        agricultural practices.
+      </p>
+    </div>
+
+  </div>
+</section>
+```
 
         {/* CONTACT SECTION */}
         <section id="contact" className="contact-section">
