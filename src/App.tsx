@@ -166,110 +166,127 @@ function App() {
           </div>
         </section>
 
-        {/* PROJECTS SECTION */}
-        <section id="projects" className="projects-section">
-          <div className="projects-container">
-            <div className="projects-heading">
-              <p className="section-label">MY WORK & EXPERIENCE</p>
-              <h2>Featured <span>Projects</span></h2>
-              <p>
-                A selection of my entrepreneurial activities,
-                academic contributions and ongoing projects.
-              </p>
-            </div>
+        ```jsx
+{/* PROJECTS SECTION */}
+<section id="projects" className="projects-section">
+  <div className="projects-container">
+    <div className="projects-heading">
+      <p className="section-label">MY WORK & EXPERIENCE</p>
+      <h2>Featured <span>Projects</span></h2>
+      <p>
+        A showcase of my entrepreneurial ventures, academic
+        contributions and practical projects across technology,
+        business and research.
+      </p>
+    </div>
 
-            <div className="projects-grid">
-              <div className="project-card">
-                <p className="project-category">
-                  RESEARCH & ENTREPRENEURSHIP
-                </p>
-                <h3>Wealth Research Hub</h3>
-                <p>
-                  A research support platform focused on academic
-                  project guidance, data analysis and research
-                  development.
-                </p>
-                <span className="project-status">Published · Live</span>
-                <a
-                  href="https://hennywealth619-hello-hub.adebowaleeniola.workers.dev/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Visit Website →
-                </a>
-              </div>
+    <div className="projects-grid">
 
-              <div className="project-card">
-                <p className="project-category">ENTREPRENEURSHIP</p>
-                <h3>Wealth Laundry Service</h3>
-                <p>
-                  An entrepreneurial venture providing laundry
-                  services with a focus on quality, convenience
-                  and timely delivery.
-                </p>
-                <span className="project-status">Business Venture</span>
-                <a
-                  href="https://wa.me/message/ONUDDQNGARK4P1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Contact Us on WhatsApp →
-                </a>
-              </div>
+      {/* WEALTH RESEARCH HUB */}
+      <div className="project-card">
+        <p className="project-category">
+          RESEARCH & ENTREPRENEURSHIP
+        </p>
+        <h3>Wealth Research Hub</h3>
+        <p>
+          An academic research support platform providing
+          project guidance, research development, data analysis
+          and scholarly writing support to students and researchers.
+        </p>
+        <span className="project-status">Published · Live</span>
+        <a
+          href="https://hennywealth619-hello-hub.adebowaleeniola.workers.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit Website →
+        </a>
+      </div>
 
-              <div className="project-card">
-                <p className="project-category">ACADEMIC RESEARCH</p>
-                <h3>Research & Publications</h3>
-                <p>
-                  My published academic research, reflecting my
-                  interest in scientific inquiry, knowledge
-                  development and scholarly contributions.
-                </p>
-                <span className="project-status">Published Research</span>
-                <a
-                  href="https://journalajrcs.com/index.php/AJRCS/article/view/443"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Published Work →
-                </a>
-              </div>
+      {/* WEALTH LAUNDRY SERVICE */}
+      <div className="project-card">
+        <p className="project-category">ENTREPRENEURSHIP</p>
+        <h3>Wealth Laundry Service</h3>
+        <p>
+          An entrepreneurial venture delivering laundry services
+          with a commitment to quality, convenience, excellent
+          customer service and timely delivery.
+        </p>
+        <span className="project-status">Business Venture</span>
+        <a
+          href="https://wa.me/message/ONUDDQNGARK4P1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Contact Us on WhatsApp →
+        </a>
+      </div>
 
-              <div className="project-card">
-                <p className="project-category">SOFTWARE DEVELOPMENT</p>
-                <h3>Python-Based CBT Application</h3>
-                <p>
-                  Developed a Computer-Based Test application using
-                  Python to support online examinations and automated
-                  assessment. The application features multiple-choice
-                  questions, automatic score calculation, examination
-                  timing and result storage.
-                </p>
-                <span className="project-status">
-                  Completed Project · Live
-                </span>
-                <a
-                  href="https://gns-101-cbt-ahfkgne4yg8mhvnuuyxxes.streamlit.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View Live Application →
-                </a>
-              </div>
+      {/* RESEARCH AND PUBLICATIONS */}
+      <div className="project-card">
+        <p className="project-category">ACADEMIC RESEARCH</p>
+        <h3>Research & Publications</h3>
+        <p>
+          My academic research and scholarly contributions,
+          demonstrating an interest in scientific inquiry,
+          knowledge development and evidence-based research.
+        </p>
+        <span className="project-status">Published Research</span>
+        <a
+          href="https://journalajrcs.com/index.php/AJRCS/article/view/443"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Published Work →
+        </a>
+      </div>
 
-              <div className="project-card">
-                <p className="project-category">TECHNOLOGY</p>
-                <h3>Personal Portfolio</h3>
-                <p>
-                  This portfolio website documents my professional
-                  journey, skills, interests and projects as I
-                  continue developing my digital capabilities.
-                </p>
-                <span className="project-status">In Development</span>
-              </div>
-            </div>
-          </div>
-        </section>
+      {/* PYTHON CBT APPLICATION */}
+      <div className="project-card">
+        <p className="project-category">SOFTWARE DEVELOPMENT</p>
+        <h3>Python-Based CBT Application</h3>
+        <p>
+          Developed a Computer-Based Test application using
+          Python to support online examinations and automated
+          assessment. Features include multiple-choice questions,
+          automatic score calculation, examination timing and
+          result storage.
+        </p>
+        <span className="project-status">
+          Completed Project · Live
+        </span>
+        <a
+          href="https://gns-101-cbt-ahfkgne4yg8mhvnuuyxxes.streamlit.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Live Application →
+        </a>
+      </div>
+
+      {/* PERSONAL PORTFOLIO */}
+      <div className="project-card">
+        <p className="project-category">TECHNOLOGY</p>
+        <h3>Personal Portfolio</h3>
+        <p>
+          Designed and developed a personal portfolio website
+          to showcase my professional journey, projects, skills
+          and interests using modern web technologies.
+        </p>
+        <span className="project-status">Published · Live</span>
+        <a
+          href="https://portfolio.adebowaleeniola.workers.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit Portfolio →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+```
 
         {/* EXPERIENCE SECTION */}
         <section id="experience" className="experience-section">
