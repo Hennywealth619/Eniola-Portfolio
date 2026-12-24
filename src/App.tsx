@@ -68,33 +68,37 @@ function App() {
 
             <div className="about-content">
               <div className="about-text">
+
                 <h3>Hello, I'm Adebowale Eniola.</h3>
 
-                <p>
-                  I am a technology enthusiast, entrepreneur,
-                  researcher and aspiring agripreneur with a
-                  passion for innovation, learning and creating
-                  meaningful impact.
-                </p>
+<p>
+  I am a technology enthusiast, entrepreneur, researcher and
+  aspiring agripreneur passionate about innovation, continuous
+  learning and creating meaningful impact.
+</p>
 
-                <p>
-                  My journey brings together different interests:
-                  technology and software development, data
-                  science, entrepreneurship, academic research
-                  and agriculture. I believe these fields offer
-                  exciting opportunities to solve problems,
-                  create value and contribute to sustainable
-                  development.
-                </p>
+<p>
+  My interests span technology and software development, data
+  science and analytics, entrepreneurship, academic research
+  and sustainable agriculture. I am particularly interested in
+  how these fields intersect to solve real-world problems,
+  create opportunities and drive sustainable development.
+</p>
 
-                <p>
-                  Beyond professional development, I value
-                  leadership, continuous learning and the
-                  opportunity to turn ideas into practical
-                  solutions. I am committed to growing my skills,
-                  building meaningful projects and creating
-                  businesses that make a difference.
-                </p>
+<p>
+  Through my academic journey, professional experiences and
+  personal projects, I continue to develop the knowledge and
+  practical skills needed to turn ideas into meaningful
+  solutions. I value leadership, creativity, discipline and
+  continuous improvement, and I enjoy exploring opportunities
+  to build, learn and contribute.
+</p>
+
+<p>
+  My long-term vision is to combine technology, business and
+  agriculture to develop innovative solutions, build sustainable
+  enterprises and create lasting value.
+</p>
               </div>
             </div>
           </div>
@@ -115,48 +119,48 @@ function App() {
             <div className="expertise-grid">
               <div className="expertise-card">
                 <h3>Technology & Software Development</h3>
-                <p>
-                  Exploring software development and building
-                  digital solutions through programming and
-                  modern web technologies.
-                </p>
-              </div>
+  <p>
+    Developing practical digital solutions through software
+    development, modern web technologies and continuous
+    exploration of emerging technologies.
+  </p>
+</div>
 
-              <div className="expertise-card">
-                <h3>Data Science & Analytics</h3>
-                <p>
-                  Proficient in Python and analytical thinking,
-                  while actively expanding skills in data science
-                  and data analysis to transform complex data
-                  into meaningful insights.
-                </p>
-              </div>
+<div className="expertise-card">
+  <h3>Data Science & Analytics</h3>
+  <p>
+    Applying Python programming skills while developing
+    expertise in data science, data analysis and analytical
+    techniques to transform complex data into meaningful
+    insights and support informed decision-making.
+  </p>
+</div>
 
-              <div className="expertise-card">
-                <h3>Entrepreneurship & Business</h3>
-                <p>
-                  Building and developing business ventures
-                  through Wealth Research Hub and Wealth
-                  Laundry Service.
-                </p>
-              </div>
+<div className="expertise-card">
+  <h3>Entrepreneurship & Business</h3>
+  <p>
+    Building and managing business ventures, including
+    Wealth Research Hub and Wealth Laundry Service, with
+    a focus on value creation and sustainable growth.
+  </p>
+</div>
 
-              <div className="expertise-card">
-                <h3>Agriculture & Agribusiness</h3>
-                <p>
-                  Exploring sustainable agriculture,
-                  livestock production and opportunities
-                  within the agribusiness sector.
-                </p>
-              </div>
+<div className="expertise-card">
+  <h3>Agriculture & Agribusiness</h3>
+  <p>
+    Exploring sustainable agriculture, livestock production
+    and agribusiness opportunities, with a long-term interest
+    in developing innovative agricultural enterprises.
+  </p>
+</div>
 
-              <div className="expertise-card">
-                <h3>Research & Academics</h3>
-                <p>
-                  Engaging in academic research, scientific
-                  writing and continuous learning, with
-                  aspirations for advanced studies.
-                </p>
+<div className="expertise-card">
+  <h3>Research & Academics</h3>
+  <p>
+    Engaging in scientific research, academic writing and
+    knowledge development, with research experience and
+    aspirations for postgraduate studies.
+  </p>
               </div>
             </div>
           </div>
