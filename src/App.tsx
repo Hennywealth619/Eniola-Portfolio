@@ -370,40 +370,45 @@ function App() {
   </div>
 </section>
 ```
+{/* CONTACT SECTION */}
+<section id="contact" className="contact-section">
+  <div className="contact-container">
+    <h2>Let's Connect</h2>
 
-        {/* CONTACT SECTION */}
-        <section id="contact" className="contact-section">
-          <div className="contact-container">
-            <h2>Get In Touch</h2>
+    <p>
+      Have an idea, a project, a research collaboration or
+      a business opportunity? I'd love to hear from you.
+      Feel free to reach out through any of the channels below.
+    </p>
 
-            <div className="contact-details">
-              <a
-                href="https://wa.me/message/ONUDDQNGARK4P1"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="contact-button"
-              >
-                WhatsApp Me →
-              </a>
+    <div className="contact-details">
+      <a
+        href="https://wa.me/message/ONUDDQNGARK4P1"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="contact-button"
+      >
+        WhatsApp Me →
+      </a>
 
-              <a
-                href="mailto:adebowaleeniola619@gmail.com"
-                className="contact-button email-button"
-              >
-                Send Me an Email →
-              </a>
+      <a
+        href="mailto:adebowaleeniola619@gmail.com"
+        className="contact-button email-button"
+      >
+        Send Me an Email →
+      </a>
 
-              <a
-                href="https://www.linkedin.com/in/adebowale-eniola-b7a739242/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="contact-button linkedin-button"
-              >
-                Connect on LinkedIn →
-              </a>
-            </div>
-          </div>
-        </section>
+      <a
+        href="https://www.linkedin.com/in/adebowale-eniola-b7a739242/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="contact-button linkedin-button"
+      >
+        Connect on LinkedIn →
+      </a>
+    </div>
+  </div>
+</section>
       </main>
 
       {/* FOOTER */}
