@@ -355,15 +355,17 @@ function App() {
     {/* EDUCATION */}
     <div className="experience-item">
       <span className="experience-date">2019 – 2024</span>
-      <h3>B.Sc. Crop and Environmental Protection</h3>
+      <h3>B.Tech. Crop and Environmental Protection</h3>
       <h4>
         Ladoke Akintola University of Technology (LAUTECH)
       </h4>
       <p>
-        Completed a Bachelor of Science degree, building an
-        academic foundation in crop science, environmental
-        protection, agricultural systems and sustainable
-        agricultural practices.
+        <p>
+  Completed a Bachelor of Technology degree, building an
+  academic foundation in crop science, environmental
+  protection, agricultural systems and sustainable
+  agricultural practices.
+</p>
       </p>
     </div>
 
